@@ -1,0 +1,86 @@
+#logo{
+    border: 15px bold;
+    padding: 20px;
+    border-radius: 15px;
+    background-color: rgb(255, 0, 0);
+}
+           
+
+#logo2{
+    border: 15px bold;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: rgb(7, 177, 177);
+}
+#BMW1{
+    color: rgb(249, 83, 0);
+    padding: 20px;
+    border: 2px bold;
+    border-radius: 15px;
+
+}
+
+#BMW2{
+    color: rgb(0, 119, 119);
+    border: 2px;
+}
+#BMW3{
+    border: 15px solid;
+    border-radius: 15px;
+    border-color: aqua;
+    color: blueviolet;
+}
+
+#logo3{
+    border: 15px solid;
+    border-radius: 15px;
+    background-color: black;
+}
+#satauri{
+     
+  display: flex;
+  justify-content: center;
+  align-items: center;   
+  height: 100px;
+  background: #333;
+  color: #fff;
+
+}
+
+#BMW4{
+
+    color: rgb(0, 0, 0);
+    font-size: large;
+}
+                #logo4{
+                    border: 15px solid;
+                    padding: 20px;
+                    border-radius: 15px;
+                    background-color: rgb(16, 49, 113);
+
+                }
+                table {
+    border: 2px solid rgb(0, 0, 0);
+    border-collapse: collapse;
+}
+
+td {
+    border: 2px solid rgb(255, 0, 0);
+    background-color: rgb(49, 134, 173);
+    padding: 10px;
+}
+
+th {
+    border: 2px solid rgb(8, 161, 5);
+    padding: 10px;
+    background-color: rgb(226, 227, 227);
+}
+.cars{
+    display: flex;
+    gap: 10px;
+
+}
+.cars{
+    width: 300px;
+    height: auto;
+}
