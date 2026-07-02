@@ -1,0 +1,133 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+ nav{
+    width: 100;
+    display: flex;
+    justify-content: center;
+    gap: 94px;
+ }
+
+nav a{
+ font-size: 24px;
+  font-family: "Roboto", sans-serif;
+  color: black;
+text-underline-offset: 10px;
+text-decoration-thickness: 5px;
+   
+}
+header{ 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    
+}
+body{
+    background-color: aquamarine;
+   /* width: 960px; */
+   /* height: 978px; */
+   display: flex;
+   justify-content: center;
+   align-items: center;
+   flex-direction: column;
+   margin: 0;
+     
+}
+#boulderingtext{
+    font-size: 64px;
+  font-family: "Roboto", sans-serif;
+margin: 0;
+
+}
+main{
+    display: flex;
+    margin: 0;
+    margin-top: 66px;
+    flex-direction: column;
+    width: 100%;
+    align-items: center;
+
+
+}
+
+.images1wrapper,.images2wrapper,.images3wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.images1wrapper ul,.images2wrapper ul,.images3wrapper ul {
+    font-size: 17px;
+    font-weight: bold;
+
+    
+}
+.imageswrapper{
+    display: flex;
+    gap: 90px;
+    margin-top: 55px;
+}
+.text-box{
+    width: 650px;
+    margin: 50px auto 0;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 14px;
+    text-align: left;
+}
+.contact-box {
+    width: 700px;
+    margin: 40px auto 80px;
+    border: 10px solid black;
+}
+.contact-box input {
+    width: 100%;
+    height: 45px;
+    border: none;
+    font-size: 20px;
+    padding-left: 15px;
+}
+.contact-box input:first-child {
+    border-bottom: 10px solid black;
+}
+
+.table-container {
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.custom-table {
+    border-collapse: collapse;
+    width: 500px; 
+    background-color: #d41010;
+    text-align: center;
+}
+
+
+.custom-table th {
+    background-color: #4CAF50; 
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.custom-table td {
+    padding: 15px;
+    border: 1px solid #dddddd;
+    color: #333333;
+    font-size: 14px;
+}
+
+
+.custom-table tbody tr:nth-child(even) {
+    background-color: #a20000;
+}
+
+
+.custom-table tbody tr:hover {
+    background-color: #170101;
+    cursor: pointer;
+}
+        
