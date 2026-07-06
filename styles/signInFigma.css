@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap');
+.positioner {
+    position: relative;
+    top: 50px;
+    left: 48px;
+    gap: 5px;
+
+}
+body {
+    background-color: #F8FAFC;
+}
+
+.signInForm {
+    background-color: #FFFF;
+    width: 444px;
+    height: 454px;
+    display: flex;
+    flex-direction: column;
+}
+
+.welcomeTexts p {
+    font-family: "Mulish", sans-serif;
+    margin: 0;
+}
+
+.welcomeTexts {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 30px;
+}
+
+#signInTxt {
+    color: #333333;
+    font-family: "Mulish", sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+#welcomeTxt {
+    font-size: 14px;
+    color: #757575;
+}
+
+.SignInMerger {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.signInForm {
+    box-shadow: 1px 1px 3px rgb(154, 153, 153);
+    border-radius: 5px;
+}
+
+.userInput {
+    display: flex;
+    flex-direction: column;
+    width: 352px;
+}
+
+.userInput input {
+    height: 45px;
+    border: 1.5px solid #DEDEDE;
+    border-radius: 5px;
+}
+
+.userInput p {
+    font-family: "Mulish", sans-serif;
+    color: #333333;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+.SigningOptions {
+    display: flex;
+    flex-direction: column;
+    width: 352px;
+    justify-content: center;
+    align-items: center;
+    gap: 21px;
+    margin-top: 30px;
+}
+
+.SigningOptions button {
+    height: 44px;
+    width: 352px;
+    background: #625BF7;
+    background: linear-gradient(90deg, rgba(98, 91, 247, 1) 0%, rgba(70, 62, 234, 1) 100%);
+    border: none;
+    border-radius: 5px;
+    font-family: "Mulish", sans-serif;
+    color: #FFF;
+    font-size: 16px;
+    font-weight: bolder;
+}
+
+.SigningOptions a {
+    text-decoration: none;
+    color: #625BF7;
+    font-family: "Mulish", sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+}
