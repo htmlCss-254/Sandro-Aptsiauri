@@ -1,0 +1,129 @@
+header{
+    display: flex;
+    justify-content: center;
+    background-color: azure;}
+    
+
+.image-gallery {
+  display: flex;            
+  justify-content: center;
+  width: 100%;}     
+
+
+.image-gallery{
+  
+.gallery-item {
+  flex: 1;
+  max-width: 33%;
+  height: 350px;
+  object-fit: cover;
+  
+  
+  border-radius: 15px;    
+  transition: transform 0.8s ease, box-shadow 0.8s ease; 
+  cursor: pointer;             }
+
+
+.image-gallery:hover {
+
+  transform: scale(1.1) rotate(70deg); 
+  
+  
+  box-shadow: 0 10px 20px rgba(231, 9, 9, 0.3); 
+}
+}
+.player{
+    width: 100px;
+    height: 100px;
+    background-color: #ff0000;
+    animation-name: squareShaper;
+    animation-duration: 5s;
+    animation-timing-function: ease-in; 
+    animation-iteration-count: infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Trebuchet MS', sans-serif;
+    font-weight: bold;
+    font-size: 24px;
+    color:rgb(0, 255, 89);
+    margin: 0;
+}
+.square {
+    width: 100px;
+    height: 100px;
+    background-color: red;
+    animation-name: squareMover;
+    animation-duration: 5s;
+    animation-timing-function: ease-in; 
+    animation-iteration-count: infinite;
+    /* animation-direction: normal; */
+    /* border-radius: 50%; */
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 22px;
+    font-family: 'Trebuchet MS';
+    font-weight: bold;
+    color: rgb(71, 255, 108);
+}
+
+@keyframes squareMover {
+    0% {
+        background-color: red;
+        left: 10px;
+        top: 0;
+        color: rgb(71, 255, 108);
+        transform: rotate(0deg);
+    }
+
+    25% {
+        background-color: yellow;
+        left: 75%;
+        top: 0px;
+        color: rgb(255, 71, 71);
+        transform: rotate(90deg);
+
+    }
+
+    50% {
+        background-color: green;
+        color: rgb(255, 71, 194);
+        top: 220px;
+        left: 75%;
+        transform: rotate(175deg);
+    }
+
+    75% {
+        background-color: blue;
+        color: rgb(71, 230, 255);
+        top: 220px;
+        left: 10px;
+        transform: rotate(270deg);
+    }
+
+    100% {
+        background-color: red;
+        color: rgb(71, 255, 108);
+        top: 0px;
+        left: 10px;
+        transform: rotate(360deg);
+    }
+
+}
+
+body {
+    margin: 0;
+
+
+    height: 200px;
+    width: 200px;
+    position: relative;
+    background: red;
+    text-transform: uppercase;
+    animation: squareMover 20s 4;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
